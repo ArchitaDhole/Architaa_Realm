@@ -230,7 +230,7 @@ function App() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.1 }}
           >
-            HELLO, WORLD! I'M
+            HELLO, WORLD!
           </motion.p>
 
           <motion.h1
@@ -238,7 +238,7 @@ function App() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
-            ARCHITAA
+            Hi, I'm Architaa
           </motion.h1>
 
           <motion.h2
@@ -246,7 +246,7 @@ function App() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.3 }}
           >
-            COMPUTER ENGINEERING STUDENT
+            COMPUTER ENGINEERING STUDENT & WEB DEVELOPER
           </motion.h2>
 
           <motion.p
@@ -255,9 +255,13 @@ function App() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
-            I turn curious thoughts into creative experiments,
-            build things that solve problems, and explore the
-            endless possibilities of technology.
+            I'm a Computer Engineering student and aspiring Web
+            Developer based in Pune, India. I enjoy turning ideas
+            into interactive digital experiences through frontend
+            development, creative experimentation, and
+            problem-solving. Welcome to ARCHITAA REALM — a
+            collection of my projects, experiments, skills, and
+            ongoing journey in technology.
           </motion.p>
 
           <motion.div

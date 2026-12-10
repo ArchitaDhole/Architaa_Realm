@@ -6,7 +6,6 @@ import {
   Code2,
   Monitor,
   Server,
-  Database,
   Palette,
   Eye,
   Wrench,
@@ -19,19 +18,21 @@ const categories = [
   {
     name: "Frontend",
     icon: Monitor,
-    description: "Building interfaces and web experiences.",
+    description: "Building responsive websites, user interfaces and mobile experiences.",
     skills: [
       "HTML",
       "CSS",
       "JavaScript",
       "React",
-      "Vite"
+      "Vite",
+      "React Native",
+      "Expo"
     ]
   },
   {
     name: "Programming",
     icon: Code2,
-    description: "Writing logic and bringing ideas to life.",
+    description: "Using programming languages to develop applications and solve problems.",
     skills: [
       "Python",
       "JavaScript",
@@ -39,18 +40,19 @@ const categories = [
     ]
   },
   {
-    name: "Backend & Database",
+    name: "Backend & APIs",
     icon: Server,
-    description: "Working with servers, APIs and data.",
+    description: "Developing application backends and working with APIs and services.",
     skills: [
       "Node.js",
       "FastAPI",
+      "Firebase"
     ]
   },
   {
     name: "Creative Coding",
     icon: Palette,
-    description: "Creating interactive and playful experiences.",
+    description: "Experimenting with interactive graphics, animations and browser-based games.",
     skills: [
       "p5.js",
       "p5.play",
@@ -61,7 +63,7 @@ const categories = [
   {
     name: "Computer Vision",
     icon: Eye,
-    description: "Exploring cameras, gestures and image processing.",
+    description: "Exploring image processing and camera-based computer vision applications.",
     skills: [
       "OpenCV",
       "NumPy",
@@ -73,7 +75,7 @@ const categories = [
   {
     name: "Tools",
     icon: Wrench,
-    description: "Tools I use while building projects.",
+    description: "Tools and development environments used throughout my projects.",
     skills: [
       "Git",
       "GitHub",
@@ -91,10 +93,8 @@ function Skills() {
 
   return (
     <section className="skills-section" id="skills">
-
       <div className="skills-container">
 
-        {/* HEADING */}
         <motion.div
           className="skills-heading"
           initial={{ opacity: 0, y: 25 }}
@@ -117,7 +117,6 @@ function Skills() {
           </p>
         </motion.div>
 
-        {/* SKILLS EXPLORER */}
         <motion.div
           className="skills-explorer"
           initial={{ opacity: 0, y: 30 }}
@@ -126,9 +125,7 @@ function Skills() {
           transition={{ duration: 0.6 }}
         >
 
-          {/* CATEGORY SELECTOR */}
           <div className="skills-sidebar">
-
             <div className="skills-sidebar-title">
               <Sparkles size={16} />
               <span>EXPLORE TOOLKIT</span>
@@ -147,22 +144,15 @@ function Skills() {
                     onClick={() => setActiveCategory(index)}
                   >
                     <CategoryIcon size={18} />
-
                     <span>{category.name}</span>
-
-                    <span className="category-arrow">
-                      →
-                    </span>
+                    <span className="category-arrow">→</span>
                   </button>
                 );
               })}
             </div>
-
           </div>
 
-          {/* SKILL DISPLAY */}
           <div className="skills-display">
-
             <AnimatePresence mode="wait">
               <motion.div
                 key={active.name}
@@ -214,19 +204,16 @@ function Skills() {
 
               </motion.div>
             </AnimatePresence>
-
           </div>
 
         </motion.div>
 
-        {/* FOOTNOTE */}
         <div className="skills-footnote">
           <span>MY TOOLKIT IS ALWAYS EVOLVING.</span>
           <span>MORE TO LEARN. MORE TO BUILD.</span>
         </div>
 
       </div>
-
     </section>
   );
 }

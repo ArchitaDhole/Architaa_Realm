@@ -27,9 +27,9 @@ function Contact() {
           </h2>
 
           <p>
-            Have a project in mind, an interesting opportunity,
-            or just want to talk about technology?
-            My inbox is open.
+            Looking for a frontend developer, interested in
+            collaborating on a project, or have an exciting
+            opportunity? I'd love to hear from you.
           </p>
         </motion.div>
 
@@ -53,10 +53,11 @@ function Contact() {
           <h3>Let's start a conversation.</h3>
 
           <p>
-            I'm always interested in learning, collaborating
-            and exploring exciting ideas.
+            I'm a Computer Engineering student interested in
+            frontend development, web technologies, internships
+            and creative projects. Let's connect and explore
+            what we can build.
           </p>
-
 
           <a
             href="https://mail.google.com/mail/?view=cm&fs=1&to=architaacdhole@gmail.com"

@@ -15,7 +15,7 @@ const experiments = [
     title: "INVISIBILITY CLOAK",
     category: "COMPUTER VISION",
     description:
-      "An experimental visual effect that makes a selected object appear invisible using computer vision techniques.",
+      "A computer vision experiment that creates an invisibility-style visual effect by processing camera frames and detecting a selected color.",
     icon: Eye,
     color: "purple",
     status: "EXPERIMENT"
@@ -25,7 +25,7 @@ const experiments = [
     title: "GESTURE SNAP",
     category: "HAND TRACKING",
     description:
-      "A camera-based experiment that captures screenshots through hand gestures.",
+      "A camera-based gesture recognition project that captures screenshots when specific hand gestures are detected.",
     icon: Camera,
     color: "cyan",
     status: "BUILT",
@@ -36,7 +36,7 @@ const experiments = [
     title: "GESTURE PLAY",
     category: "HUMAN-COMPUTER INTERACTION",
     description:
-      "Control YouTube playback and navigate videos using hand gestures.",
+      "An interactive experiment exploring hands-free media control through hand gestures, including YouTube playback and video navigation.",
     icon: Hand,
     color: "pink",
     status: "BUILT"
@@ -46,7 +46,7 @@ const experiments = [
     title: "SIGN LANGUAGE DETECTION",
     category: "GESTURE RECOGNITION",
     description:
-      "A computer vision experiment exploring hand gestures and their recognition for sign language detection.",
+      "A computer vision project exploring hand gesture recognition as a way to identify sign language gestures.",
     icon: Hand,
     color: "cyan",
     status: "BUILT",
@@ -57,7 +57,7 @@ const experiments = [
     title: "THE PLAYGROUND",
     category: "CREATIVE CODING",
     description:
-      "A collection of small websites, games, apps and experiments created while exploring new ideas.",
+      "A collection of small websites, browser-based games, applications and creative coding experiments built while exploring new ideas.",
     icon: Gamepad2,
     color: "green",
     status: "ONGOING"
